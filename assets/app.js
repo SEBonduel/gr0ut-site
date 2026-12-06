@@ -111,8 +111,8 @@ if (recordNum && !reduceMotion) {
   ioRec.observe(recordNum);
 }
 
-// --- Données live des 3 clans ---
-const COLORS = { GR0UT: "#3ddc84", GR0VT: "#8b5cf6", GR0UF: "#38bdf8" };
+// --- Données live des 4 clans ---
+const COLORS = { GR0UT: "#3ddc84", GR0WT: "#f2c037", GR0VT: "#8b5cf6", GR0UF: "#38bdf8" };
 const fmt = (n) => (n == null ? "-" : String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " "));
 
 async function loadClans() {
@@ -183,10 +183,11 @@ async function loadClans() {
         <div class="clan__feat"><div><div class="pal-title">🏆 Chars de récompense gagnés</div><div class="pal-row">${manHtml}</div></div></div>
       </article>
       <div class="clans__row">
+        <article class="clan glass in" style="--c:#f2c037"><div class="clan__tag">GR0WT</div><div class="clan__role">Grout Légende</div><div class="clan__name">Dernière marche avant GR0UT</div></article>
         <article class="clan glass in" style="--c:#8b5cf6"><div class="clan__tag">GR0VT</div><div class="clan__role">Grout Elite</div><div class="clan__name">Clan Élite</div>${MANEUVERS.GR0VT ? smallStats("GR0VT", null) : ""}</article>
         <article class="clan glass in" style="--c:#38bdf8"><div class="clan__tag">GR0UF</div><div class="clan__role">Grout Family</div><div class="clan__name">Académie / détente</div></article>
       </div>`;
-    document.querySelectorAll("#stats-grid .stat__num").forEach((el, i) => { el.textContent = ["-", "-", "3"][i]; });
+    document.querySelectorAll("#stats-grid .stat__num").forEach((el, i) => { el.textContent = ["-", "-", "4"][i]; });
   }
 }
 loadClans();

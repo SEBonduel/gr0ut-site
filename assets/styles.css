@@ -118,7 +118,7 @@ section:not(.hero) { max-width: var(--maxw); margin: 0 auto; padding: clamp(4rem
 
 /* ---------- Clans ---------- */
 .clans__grid { display: grid; grid-template-columns: 1fr; gap: 1.4rem; }
-.clans__row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem; }
+.clans__row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
 .clan {
   position: relative; padding: 2.2rem 1.8rem; text-align: center; overflow: hidden;
   transition: transform 0.35s cubic-bezier(.2,.8,.2,1), border-color 0.35s, box-shadow 0.35s;
